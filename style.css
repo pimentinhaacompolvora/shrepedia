@@ -1,0 +1,70 @@
+body {
+    
+    color: rgb(192, 87, 12);
+    background: rgb(223, 86, 6);
+    margin: 10px;
+    font-family: "Federant", serif;
+    margin-bottom: 100px;
+}
+
+header {
+    
+    border-bottom: solid 2px rgb(182, 116, 17);
+    padding: 30px;
+    font-size: 45px;
+    font-family: "Macondo", cursive;
+    color: rgb(73, 228, 42);
+}
+
+.chamada {
+    background: rgb(255, 235, 178);
+    padding-bottom: 80px;
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+p {
+    font-size: 25px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+   
+}
+
+.categoria-videos img {
+    opacity: 0.5;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid rgb(182, 116, 17);
+}
+
+.categoria h2 {
+    .macondo-regular {
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+    font-family: "Macondo", cursive;
+    color: rgb(73, 228, 42);
+}
